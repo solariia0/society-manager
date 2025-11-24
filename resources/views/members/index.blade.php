@@ -5,8 +5,9 @@
    <ol>
    @foreach($members as $member)
        <li>
-           <a href="members/{{ $member["id"] }}"> {{ $member["name"] }} | {{$member["up"]}} </a>
-           <button>edit</button> <button>delete</button>
+           <x-block href="/members/{{ $member['id'] }}">
+               {{ $member['name'] }} | {{$member['up']}}
+           </x-block>
        </li>
    @endforeach
    </ol>

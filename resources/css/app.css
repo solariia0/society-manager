@@ -9,3 +9,108 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+:root{
+    --blue: #b6d9e0;
+    --font-blue: #3e668a;
+    --purple: #886cb8;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 15vw 80vw;
+    text-align: center;
+    background-color: var(--blue);
+}
+
+header {
+    background-color: var(--font-blue);
+    height: 100vh;
+}
+
+nav {
+    padding: 5px;
+}
+
+a>h1, a>h3, a>h5 {
+    color: var(--blue);
+    padding-bottom: 10%;
+}
+
+a>h1::after {
+    content: "";
+    position: relative;
+    left: 1em;
+    bottom: 1em;
+    color: mediumpurple;
+    opacity: 50%;
+    font-size: 70%;
+    width: 5px;
+    height:10px;
+}
+
+h1 {
+    font-size: 150%;
+}
+
+a>h1:hover, a>h3:hover, a>h5:hover {
+    color: white;
+}
+
+main {
+    display: grid;
+    padding-left: 0;
+}
+.events, .news {
+    display: grid;
+    width: 80vw;
+    overflow: scroll;
+    scrollbar-width: thin;
+    grid-auto-flow: column;
+    grid-auto-columns: 15vw;
+    grid-auto-rows: 20vh;
+}
+
+.banner {
+    background: linear-gradient(var(--font-blue), var(--purple));
+    width: 100%;
+}
+
+main>h3 {
+    color: var(--font-blue);
+    font-weight: bolder;
+    font-size: 150%;
+}
+
+.item {
+    border-radius: 5%;
+    border-style: solid;
+    border-width: 2px;
+    display: grid;
+    grid-template-rows: 50%;
+    margin-right: 5%;
+}
+
+.item>h5 {
+    color: var(--font-blue);
+    font-weight: bolder;
+    font-size: 130%;
+}
+
+.item>p {
+    color: var(--purple);
+}
+
+.a, a>.a {
+    background-color: #4a5568;
+    border-top-left-radius: 5%;
+    border-top-right-radius: 5%;
+}
+
+button {
+    background-color: var(--blue);
+    border-radius: 5%;
+    border-style: none;
+    padding: 5px;
+    color: var(--font-blue);
+}

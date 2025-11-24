@@ -1,0 +1,27 @@
+<x-layout>
+    <h1>Create event</h1>
+    <input
+        type="text"
+        id="title"
+        placeholder="title"
+        required/>
+    <input
+        type="text"
+        id="description"
+        placeholder="description"
+        required/>
+    <input
+        type="datetime-local"
+        id="date"
+        required
+        />
+    <input
+        type="text"
+        id="location"
+        placeholder="location"
+        required
+    />
+    <input
+        type="submit"
+    />
+</x-layout>
